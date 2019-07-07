@@ -8,7 +8,7 @@ SMAM doesn't pull its dependencies automatically, you need the following install
 * `g++-8` and `gcc-8` (C++17 Filesystem library)
 * [libcurl](https://curl.haxx.se/libcurl/)
 * [libxml++](http://libxmlplusplus.sourceforge.net/) (preferably version 3.0+)
-* [jsoncpp](https://github.com/open-source-parsers/jsoncpp)
+* [nlohmann json](https://github.com/nlohmann/json)
 * [Boost.Program\_options](https://www.boost.org/doc/libs/release/doc/html/program_options.html)
 * [libzip](https://libzip.org/)
 * Package names for Ubuntu are available in `.travis.yml` file.
