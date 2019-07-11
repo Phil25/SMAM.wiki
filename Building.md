@@ -1,17 +1,8 @@
+SMAM uses [Conan](https://conan.io/) to manage its [dependencies](https://github.com/Phil25/SMAM/blob/master/conanfile.py#L8-L15) and build the project. Recommended Conan installation is through pip: `pip install conan`. More info on installing Conan [on its wiki](https://docs.conan.io/en/latest/installation.html).
+
 # Table of contents
-* [Build dependencies](#build-dependencies-)
 * [Building](#building-)
 * [Running and testing](#running-and-testing-)
-
-# Build dependencies [^](#table-of-contents)
-SMAM doesn't pull its dependencies automatically, you need the following installed to compile SMAM:
-* `g++-8` and `gcc-8` (C++17 Filesystem library)
-* [libcurl](https://curl.haxx.se/libcurl/)
-* [libxml++](http://libxmlplusplus.sourceforge.net/) (preferably version 3.0+)
-* [nlohmann json](https://github.com/nlohmann/json)
-* [Boost.Program\_options](https://www.boost.org/doc/libs/release/doc/html/program_options.html)
-* [libzip](https://libzip.org/)
-* Package names for Ubuntu are available in `.travis.yml` file.
 
 # Building [^](#table-of-contents)
 1. Clone the repo and cd to it: `git clone https://github.com/Phil25/SMAM && cd SMAM`
