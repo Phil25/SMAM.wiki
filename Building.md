@@ -7,7 +7,7 @@ SMAM uses Conan to manage its [dependencies](https://github.com/Phil25/SMAM/blob
 1. Designate a directory for building: `mkdir build && cd build`
 1. Install build dependencies and set up CMake using Conan.
     * `conan install .. --build missing`
-    * For development and testing, append `-s build_type=Debug`
+    * For development and unit testing, append `-s build_type=Debug`
 1. Build the project: `conan build ..`
 
 # Running and testing
