@@ -1,4 +1,4 @@
-SMAM uses Conan to manage its [dependencies](https://github.com/Phil25/SMAM/blob/master/conanfile.py#L9-L14) and build the project. Recommended installation is through [pip](https://pypi.org/project/pip/): `pip install conan`. More info on installing Conan [on its wiki](https://docs.conan.io/en/latest/installation.html).
+SMAM uses Conan to manage its [dependencies](https://github.com/Phil25/SMAM/blob/master/conanfile.py#L7-L14) and build the project. Recommended installation is through [pip](https://pypi.org/project/pip/): `pip install conan`. More info on installing Conan [on its wiki](https://docs.conan.io/en/latest/installation.html).
 
 > Building SMAM is supported only on Linux. Windows and OSX builds are planned.
 
