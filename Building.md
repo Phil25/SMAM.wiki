@@ -2,6 +2,8 @@ SMAM uses Conan to manage its [dependencies](https://github.com/Phil25/SMAM/blob
 
 > Building SMAM is supported only on Linux. Windows and OSX builds are planned.
 
+> As the build system installs dependencies on your system, I **strongly** recommend you perform these steps in a [venv](https://packaging.python.org/guides/installing-using-pip-and-virtual-environments/#creating-a-virtual-environment).
+
 # Building
 1. Clone the repo and cd to it: `git clone https://github.com/Phil25/SMAM && cd SMAM`
 1. Designate a directory for building: `mkdir build && cd build`
@@ -14,4 +16,4 @@ SMAM uses Conan to manage its [dependencies](https://github.com/Phil25/SMAM/blob
 From the previously created `build` directory:
 * `./bin/smam` to run SMAM.
 * `./bin/tests` to run unit tests (only in `Debug` build).
-* `../test/alltest.sh . ./bin/smam` to run integration tests (should be in `Debug` build)
+* `python -m pytest ..` to run integration tests (should be in `Debug` build)
